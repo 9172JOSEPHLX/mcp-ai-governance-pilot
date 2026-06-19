@@ -1,0 +1,17 @@
+[project]
+name = "mcp-ai-governance-pilot"
+version = "0.1.0"
+description = "Minimal MCP server demonstrating resources, tools, and prompts for AI project governance."
+requires-python = ">=3.10"
+dependencies = [
+    "mcp[cli]>=1.28.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=9.1.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

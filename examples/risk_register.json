@@ -1,0 +1,15 @@
+﻿{
+  "project_id": "mcp-pilot-001",
+  "risks": [
+    {
+      "id": "R1",
+      "label": "Missing timeout policy",
+      "severity": "MEDIUM"
+    },
+    {
+      "id": "R2",
+      "label": "Read-only pilot scope",
+      "severity": "LOW"
+    }
+  ]
+}
